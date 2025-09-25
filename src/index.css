@@ -1,0 +1,42 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.main{
+  width: 400px;
+  margin: auto;
+  border: 1px solid black;
+  padding: 0px 20px 10px 20px;
+}
+
+h1{
+  line-height: 90px;
+}
+p{
+  font-size: 20px;
+}
+input{
+  width: 98%;
+  height: 30px;
+  margin: 10px 0px;
+  border: 2px solid black;
+}
+
+button{
+  width: 98%;
+  padding: 10px 0px;
+  background-color: black;
+  color: white;
+  border: none;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.result{
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: 600;
+}
